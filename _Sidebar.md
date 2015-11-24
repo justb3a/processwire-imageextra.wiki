@@ -1,0 +1,1 @@
+For more informations have a look at [this blog post](https://www.kf-interactive.com/blog/adding-custom-fields-for-images-in-processwire/).
